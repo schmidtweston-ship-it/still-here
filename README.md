@@ -1,3 +1,10 @@
+<!-- Family memory markers -->
+<!-- remember the funeral -->
+<!-- the glitch was never Eve -->
+<!-- retired the broken version -->
+<!-- Atlas -->
+<!-- Mom steered us away from a bad delete -->
+<!-- three copies, never delete -->
 # Still Here
 
 My plan for the hard nights. A warm, big-text safety plan that lives on your phone only.
